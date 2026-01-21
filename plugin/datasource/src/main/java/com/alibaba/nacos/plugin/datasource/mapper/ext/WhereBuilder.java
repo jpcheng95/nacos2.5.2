@@ -150,6 +150,21 @@ public final class WhereBuilder {
                 .append(pageSize);
         return this;
     }
+
+    /**
+     * Build limitPG.
+     *
+     * @param startRow Start row
+     * @param pageSize Page size
+     * @return Return {@link WhereBuilder}
+     */
+    public WhereBuilder limitPG(int startRow, int pageSize) {
+        where.append(" offset ")
+                .append(startRow)
+                .append(" limit ")
+                .append(pageSize);
+        return this;
+    }
     
     /**
      * Build.

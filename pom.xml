@@ -137,6 +137,7 @@
         <log4j.version>2.17.1</log4j.version>
         
         <mysql-connector-java.version>8.2.0</mysql-connector-java.version>
+        <postgresql.version>42.7.2</postgresql.version>
         <derby.version>10.14.2.0</derby.version>
         <jjwt.version>0.11.2</jjwt.version>
         <grpc-java.version>1.64.2</grpc-java.version>
@@ -539,7 +540,7 @@
             <properties>
                 <maven.javadoc.skip>false</maven.javadoc.skip>
             </properties>
-            
+
             <build>
                 <plugins>
                     <plugin>
@@ -980,7 +981,13 @@
                 <artifactId>mysql-connector-j</artifactId>
                 <version>${mysql-connector-java.version}</version>
             </dependency>
-            
+
+            <dependency>
+                <groupId>org.postgresql</groupId>
+                <artifactId>postgresql</artifactId>
+                <version>${postgresql.version}</version>
+            </dependency>
+
             <dependency>
                 <groupId>org.apache.derby</groupId>
                 <artifactId>derby</artifactId>

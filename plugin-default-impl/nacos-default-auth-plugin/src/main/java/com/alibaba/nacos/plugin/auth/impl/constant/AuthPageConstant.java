@@ -31,6 +31,8 @@ public class AuthPageConstant {
     public static final String FETCH_NEXT = "FETCH NEXT ? ROWS ONLY";
     
     public static final String LIMIT = "LIMIT";
+
+    public static final String OFFSET_LIMIT = "OFFSET ? LIMIT ? ";
     
     public static final String LIMIT_SIZE = "LIMIT ?,?";
     
